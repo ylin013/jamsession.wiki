@@ -1,4 +1,4 @@
-## User Stories
+## User Stories | Yan Feng
 1. As a user, I want to connect with fellow musicians to create music.
 2. As a developer, I want to provide a functional and intuitive interface so our users can use it without trouble.
 3. As a developer, I want to protect my platform from hackers and keeping my user's information safe.
